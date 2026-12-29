@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/UCAGEN/.github/main/profile/ucagen.png" width="100%" alt="UCAGEN — Unified Client Architecture Generator. AI helps specify the application. UCAGEN generates its architecture. AI implements and tests the logic.">
+  <img src="https://raw.githubusercontent.com/UCAGEN/.github/main/profile/banner.svg" width="100%" alt="UCAGEN — Unified Client Architecture Generator. AI helps specify the application. UCAGEN generates its architecture. AI implements and tests the logic.">
 </p>
 
 # The Era of Autonomous Client Application Development Is Coming
