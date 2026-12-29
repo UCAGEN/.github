@@ -21,7 +21,9 @@ We started working on that question long before generative AI. Autonomous develo
 1. **Give every operation a contract.** An **atom** represents one complete operation. It defines what to validate, when to ask for confirmation, what to execute and how to deliver the result.
 2. **Keep the framework at the boundary.** A **binder** connects a platform event to an atom. A click in Swing and a tap on Android can initiate the same operation.
 3. **Make architecture reproducible.** Generate the application structure from a specification. A developer joining the project should be able to predict where the next operation lives.
-4. **Make autonomy accountable.** Define the observable outcome before implementation. If the user cancels a transfer, every client must leave the balance unchanged. Turn that promise into a test.
+4. **Make the atom the unit of autonomous development.** Each atom has a clearly defined scope of responsibility, its own lifecycle and explicit criteria for correctness. A dedicated AI agent can implement and test the atom without making architectural decisions or changing the structure of the application.
+
+**AI has autonomy within each operation. The architecture remains invariant.**
 
 ## Before AI, after AI
 
