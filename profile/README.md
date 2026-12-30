@@ -8,7 +8,7 @@
 
 We believe that decision belongs to the architect. UCAGEN turns a specification of views and operations into a working application skeleton. The architect defines the rules once. Every generated client follows them.
 
-[Explore UCAGEN](https://www.ucagen.com/) · [Read the documentation](https://www.ucagen.com/documentation) · [See the source code](#explore-the-templates)
+[Explore UCAGEN](https://www.ucagen.com/) · [Read the documentation](https://www.ucagen.com/documentation) · [See the source code](#explore-the-templates) · [Banking Manager](https://github.com/UCAGEN/banking-manager)
 
 ## The UCAGEN Manifesto
 
@@ -40,6 +40,14 @@ With AI, the same invariant gives autonomous agents a precise division of work.
 **The same architecture works when a human writes every line of business logic.** That is what makes it useful when an agent writes those lines instead.
 
 [Banking workspace case study](https://www.ucagen.com/case-banking-manager) · [Vector editor case study](https://www.ucagen.com/case-vector-editor)
+
+## Banking Manager
+
+[Banking Manager](https://github.com/UCAGEN/banking-manager) is a JavaFX retail banking demo built with UCAGEN and AI. Its 30 views and 258 operations use the same view and binder contract as the employee directory example.
+
+What happens if a transfer succeeds but the reply never arrives? Follow the operation from the confirmation dialog to the command journal, then see how the client checks the result without sending the transfer again.
+
+[Run the demo](https://github.com/UCAGEN/banking-manager#run-the-demo) · [From CRUD to Banking Manager](https://github.com/UCAGEN/banking-manager#from-crud-to-banking-manager) · [Trace a transfer](https://github.com/UCAGEN/banking-manager#trace-a-transfer)
 
 ## Follow one operation across platforms
 
